@@ -1,9 +1,14 @@
 import streamlit as st
 
-page = st.navigation(
-    [
-        st.Page("app_pages/converter.py", title="Konverter"),
-        st.Page("app_pages/ausbildung.py", title="Ausbildung"),
+navigation = st.navigation({
+    "": [
+        st.Page("app_pages/hello.py", title="Begrüssung", icon="👋"),
+    ],
+    "Konverter": [
+        st.Page("app_pages/konverter_distanz.py", title="Distanzen"),
+        st.Page("app_pages/konverter_temperatur.py", title="Temperaturen"),
+        st.Page("app_pages/konverter_druck.py", title="Drücke")
     ]
-)
-page.run()
+})
+
+navigation.run()
