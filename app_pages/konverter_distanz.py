@@ -18,7 +18,7 @@ with st.container(border=True):
     if richtung == "ft → m":
         with col1:
             feet = st.number_input(
-                "Feet (ft)", value=100.0, step=1.0, format="%.1f"
+                "Feet (ft)", value=100.0, step=10.0, format="%.1f"
             )
         with col2:
             st.metric("Meter (m)", f"{feet * 0.3048:.1f} m")
